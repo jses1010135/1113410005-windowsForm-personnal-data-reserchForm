@@ -169,7 +169,6 @@
             bDatePicker.Name = "bDatePicker";
             bDatePicker.Size = new Size(640, 71);
             bDatePicker.TabIndex = 6;
-            bDatePicker.ValueChanged += CheckDatePicker;
             // 
             // indateTimePicker
             // 
@@ -338,7 +337,6 @@
             Controls.Add(label1);
             Name = "Form1";
             Text = "Form1";
-            Load += CheckDatePicker;
             genderGroupBox.ResumeLayout(false);
             genderGroupBox.PerformLayout();
             ResumeLayout(false);

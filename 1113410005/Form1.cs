@@ -10,16 +10,6 @@ namespace _1113410005
             InitializeForm();
         }
 
-        // 確保不是先入職再出生
-        private void CheckDatePicker(object sender, EventArgs e)
-        {
-            indateTimePicker.MinDate = bDatePicker.Value.Date;
-
-            if (indateTimePicker.Value.Date < bDatePicker.Value.Date)
-            {
-                indateTimePicker.Value = bDatePicker.Value.Date;
-            }
-        }
         // 提交按鈕事件
         private void button1_Click(object sender, EventArgs e)
         {
@@ -132,13 +122,12 @@ namespace _1113410005
             return false;
         }
 
-        // 設定 label、事件、選單與日期範圍
+        // 設定 label、事件、選單範圍
         private void InitializeForm()
         {
             InitializeLabels();
             BindEvents();
             InitializeSelectionOptions();
-            InitializeDatePickers();
         }
         // 初始化標籤文字
         private void InitializeLabels()
@@ -184,13 +173,6 @@ namespace _1113410005
                     "打球", "上網", "打遊戲", AddInterestItemText
                 });
             }
-        }
-        // 設定日期選擇器的範圍
-        private void InitializeDatePickers()
-        {
-            bDatePicker.MaxDate = DateTime.Today;
-            indateTimePicker.MaxDate = DateTime.Today;
-            indateTimePicker.MinDate = bDatePicker.Value.Date;
         }
 
         // 檢查必填欄位
